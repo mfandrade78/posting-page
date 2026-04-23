@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="wrap">
+        <h1>Criar publicações</h1>
+
+        <section class="card">
+            <div class="form-header">
+                <div class="avatar">VC</div>
+                <div>
+                    <div class="form-header-text">Nova publicação</div>
+                    <div class="form-header-sub">jsonplaceholder.typicode.com/posts</div>
+                </div>
+            </div>
+
+            <form id="post-form">
+                <div class="form-group">
+                    <label for="titulo">Título</label>
+                    <input type="text" id="titulo" placeholder="Sobre o que você quer falar?" autocomplete="off" required>
+                </div>
+
+                <div class="btn-row">
+                    <button type="submit" id="btn-post">Publicar</button>
+                </div>
+            </form>
+        </section>
+
+        <!-- Saída -->
+         <section id="feed-section">
+            <div class="feed-label">Publicações</div>
+
+            <div id="badge-container"></div>
+
+            <article class="post-card">
+                <div class="post-header">
+                    <div class="avatar">VC</div>
+                    <div>
+                        <div class="post-author">Você</div>
+                        <div class="post-time" id="post-time">agora mesmo</div>
+                    </div>
+                </div>
+
+                <h2 id="renderizador-titulo"></h2>
+                <p id="renderizador-conteudo"></p>
+
+                <div class="post-id" id="post-id"></div>
+            </article>
+         </section>
+
+         <div id="empty-hint" class="empty-state">
+            Preencha o formulário acima e clique em <strong>Publicar</strong> para ver seu post aqui.
+         </div>
+        <script src="script.js"></script>
+</html>
